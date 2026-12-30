@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+demo-out/
+example-lab/handoff/
+example-lab/handoff-*.zip
+example-lab/__pycache__/
+.DS_Store

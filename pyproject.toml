@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-handoff"
+version = "0.3.0"
+description = "lab-handoff: reproducible lab project handoff pack generator (MVP)"
+requires-python = ">=3.9"
+
+[project.scripts]
+handoff = "handoff:main"
+
+[tool.setuptools]
+py-modules = ["handoff"]
